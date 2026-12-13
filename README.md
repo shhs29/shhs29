@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @shhs29.
 - 👀 I’m interested in Graph Neural Networks.
-- 🌱 I’m currently working as a Data Analyst.
+- 🌱 I’m currently working as a Software Engineering Manager on an AI Platform.
 - 📫 You can reach me via email at shwetaaj59@gmail.com.
 
 <!---
